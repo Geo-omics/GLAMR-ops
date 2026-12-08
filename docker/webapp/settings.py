@@ -97,6 +97,9 @@ HTTPD_FILESTORAGE_ROOT = '/storage-local'
 # env override
 if environ.get('DJANGO_ENABLE_TEST_VIEWS') == 'true':
     ENABLE_TEST_VIEWS = True
+match environ.get('DJANGO_ENABLE_BOUNCER'):
+    case 'true': ENABLE_BOUNCER = True
+    case 'false': ENABLE_BOUNCER = False
 if environ.get('DJANGO_DEBUG') == 'true':
     DEBUG = True
 

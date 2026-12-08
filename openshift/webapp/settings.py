@@ -99,3 +99,6 @@ GLOBUS_FILE_APP_URL_BASE = 'https://app.globus.org/file-manager?origin_id=d16258
 # env override
 if environ.get('DJANGO_ENABLE_TEST_VIEWS') == 'true':
     ENABLE_TEST_VIEWS = True
+match environ.get('DJANGO_ENABLE_BOUNCER'):
+    case 'true': ENABLE_BOUNCER = True
+    case 'false': ENABLE_BOUNCER = False
