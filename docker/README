@@ -31,4 +31,4 @@ container:/$ createuser glamr_django
 container:/$ createdb --owner glamr_django glamr
 
 host:/$ docker exec -it glamr_webapp_1 bash
-container:/$ manage_mibios migrate
+container:/$ manage-mibios migrate
